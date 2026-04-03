@@ -1,0 +1,72 @@
+﻿--- Adding test data ---
+
+--- Analytics Endpoint ---
+200
+{
+  "total_income": 10500.0,
+  "total_expenses": 450.0,
+  "current_balance": 10050.0,
+  "category_breakdown": {
+    "income": {
+      "freelance": 1500.0,
+      "salary": 9000.0
+    },
+    "expense": {
+      "food": 300.0,
+      "utilities": 150.0
+    }
+  },
+  "monthly_totals": {
+    "2026-03": {
+      "income": 10500.0,
+      "expenses": 450.0
+    },
+    "2026-04": {
+      "income": 0.0,
+      "expenses": 0.0,
+      "string": 250.0
+    }
+  },
+  "recent_activity": [
+    {
+      "amount": 250.0,
+      "type": "string",
+      "category": "string",
+      "date": "2026-04-03",
+      "notes": "string",
+      "id": 1
+    },
+    {
+      "amount": 50.0,
+      "type": "expense",
+      "category": "utilities",
+      "date": "2026-03-20",
+      "notes": null,
+      "id": 13
+    },
+    {
+      "amount": 50.0,
+      "type": "expense",
+      "category": "utilities",
+      "date": "2026-03-20",
+      "notes": null,
+      "id": 9
+    },
+    {
+      "amount": 50.0,
+      "type": "expense",
+      "category": "utilities",
+      "date": "2026-03-20",
+      "notes": null,
+      "id": 5
+    },
+    {
+      "amount": 100.0,
+      "type": "expense",
+      "category": "food",
+      "date": "2026-03-16",
+      "notes": null,
+      "id": 12
+    }
+  ]
+}
